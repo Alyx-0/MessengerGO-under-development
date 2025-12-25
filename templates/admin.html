@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Username</th>
+            <th>Password</th>
+        </tr>
+        {{range .users}}
+        <tr>
+            <td>{{.ID}}</td>
+            <th>{{.Username}}</th>
+            <th>{{.Password}}</th>
+        </tr>
+        {{end}}
+    </table>
+</body>
+</html>

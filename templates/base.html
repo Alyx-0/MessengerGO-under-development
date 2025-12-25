@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link href='https://fonts.googleapis.com/css?family=Inter' rel='stylesheet'>
+        <link rel="stylesheet" href="/style/static/base.css">
+        <title>KLT Messenger</title>
+        {{if .isHome}}
+            {{block "home_head" .}}{{end}}
+        {{else if .isReg}}
+            {{block "reg_head" .}}{{end}}
+        {{else if .isLog}}
+            {{block "log_head" .}}{{end}}
+        {{else if .isMain}}
+            {{block "main_head" .}}{{end}}
+        {{end}}
+    </head>
+    <body>
+        {{if .isHome}}
+            {{block "home_body" .}}{{end}}
+        {{else if .isReg}}
+            {{block "reg_body" .}}{{end}}
+        {{else if .isLog}}
+            {{block "log_body" .}}{{end}}
+        {{else if .isMain}}
+            {{block "main_body" .}}{{end}}
+        {{end}}
+    </body>
+</html>

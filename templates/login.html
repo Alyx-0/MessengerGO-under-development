@@ -1,0 +1,17 @@
+{{define "log_head"}}
+<link rel="stylesheet" href="/style/static/login.css">
+{{end}}
+
+{{define "log_body"}}
+<div class="main">
+    <h1>Log In</h1>
+    <form>
+        <p><input type="text" placeholder="Enter Username"></p>
+        <p></p><input type="password" placeholder="Enter Password"></p>
+        <p><button type="submit">Sign In</button></p>
+    </form>
+    <label>Don't have an account yet?</label>
+    <a href="/registration">Create an account</a>
+</div>
+{{end}}
+{{template "base.html" .}}

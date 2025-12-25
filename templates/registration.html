@@ -1,0 +1,18 @@
+{{define "reg_head"}}
+<link rel="stylesheet" href="/style/static/registration.css">
+{{end}}
+
+{{define "reg_body"}}
+<div class="main">
+    <h1>Registration</h1>
+    <form method="post" action="/registration">
+        <p><input type="text" placeholder="Enter Username" name="username"></p>
+        <p></p><input type="password" placeholder="Enter Password" name="password"></p>
+        <p><input type="password" placeholder="Enter Password Again" name="password_check"></p>
+        <p><button type="submit">Sign Up</button></p>
+    </form>
+    <label>Already have an account?</label>
+    <a href="/login">Log In</a>
+</div>
+{{end}}
+{{template "base.html" .}}
